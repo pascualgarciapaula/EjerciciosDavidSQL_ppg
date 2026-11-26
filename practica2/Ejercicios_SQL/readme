@@ -1,0 +1,22 @@
+En este proyecto se realizan diez ejercicios utilizando la base de datos moviebig.db. He incluido funciones con 
+consultas y filtros para obtener información sobre películas según su duración, valoración, popularidad, presupuesto y fecha de estreno
+
+id= Identificador único del animal
+
+animal= Tipo de animal
+
+nombre= Nombre del animal
+
+sexo= Macho o hembra
+
+fecha_nacimiento= Fecha de nacimiento
+
+especie= Clasificación según su alimentación
+
+fecha_incorporacion= Fecha de llegada al zoológico
+
+comida_diaria_kg= Cantidad de comida diaria en kilos
+
+jaula= Número de jaula
+
+peso_llegada_kg= Peso del animal al llegar

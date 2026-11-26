@@ -1,0 +1,42 @@
+es una base de datos de movies. En esta práctica se realizan seis ejercicios utilizando una base de datos de películas. Se busca información sobre las películas según su país, popularidad, valoración y hora de estreno. También se aprende a ordenar los datos, aplicar diferentes filtros y trabajar con valores nulos en SQL.
+
+Los campos que aparecen son: 
+id= id de las películas
+
+title= Titulo
+
+original_title= Titulo en el idioma original
+
+budget= Presupuesto de producción
+
+revenue= Ingresos 
+
+genres= Géneros del cine
+
+homepage= Página web oficial
+
+keywords= Palabras claves
+
+original_language= Idioma original
+
+overview= Resumen de la película
+
+popularity= Indice  de popularidad
+
+production_companies= Empresas productoras
+
+production_countries= Paises de producción
+
+release_date= Fecha de estreno
+
+runtime= Duración de la peli en minutos.
+
+spoken_languages= Idiomas hablados en la película
+
+status= Estado de lanzamiento
+
+tagline= Eslogan promocional
+
+vote_average= Valoración media de la gente
+
+vote_count= Número total de votos
