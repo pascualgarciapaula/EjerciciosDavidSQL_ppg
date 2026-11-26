@@ -1,0 +1,12 @@
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: 15
+PRIMER_MENSAJE: este es el enunciado: Repositorio a utilizar: movies. Se necesita conocer el nombre de
+ULTIMO_MENSAJE: not and original_title != '' then title else 'Sin título' end as NombreFinal order by production_countries asc;
+USO: Pediste revisar consultas, ayuda para completar ejercicios y explicaciones de conceptos/sintaxis (tagline, DESC, múltiples palabras, <>/!=, CASE/WHEN); yo revisé y corregí SQL, di pistas sin dar toda la respuesta cuando lo pediste y propuse soluciones con CASE WHEN y COALESCE.
+ERRORES: Sin paréntesis en LOWER(overview) (detectado por el error SQL y corregido por mí); fecha '01-01-1980' y falta de ORDER BY popularity DESC (detectados por mí); omitir runtime > 0 (detectado por mí tras tu borrador); punto y coma tras FROM movies y falta de coma antes de CASE (detectado por mí).
+CALIDAD/PROACTIVIDAD/INDEPENDENCIA:
+CALIDAD: 4 — Hubo iteraciones correctivas en sintaxis y lógica, pero las consultas finales quedaron resueltas.
+PROACTIVIDAD: 3 — Pediste aclaraciones puntuales y sugerí variantes o pasos siguientes, aunque sin explorar alternativas por tu cuenta.
+INDEPENDENCIA: 2 — Depusiste intentos iniciales en varios ejercicios, pero necesitaste guía constante ante bloqueos y errores.
+
+ENLACE = https://share.gemini.google/p29s8w5NRJ5J
